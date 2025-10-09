@@ -38,6 +38,16 @@
               :active="request()->is('classrooms')"
               >Classroom
               </x-nav-link>
+              <x-nav-link 
+              href="/teachers"
+              :active="request()->is('teachers')"
+              >Teacher
+              </x-nav-link>
+              <x-nav-link 
+              href="/subjects"
+              :active="request()->is('subjects')"
+              >Subject
+              </x-nav-link>
               <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
             </div>
           </div>
